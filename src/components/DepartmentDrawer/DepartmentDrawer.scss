@@ -1,0 +1,95 @@
+.department-drawer {
+    width: 400px;
+    padding: 24px;
+    position: relative;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    height: 100%;
+    
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 16px;
+        gap: 16px;
+    }
+
+    &__close-header {
+        flex-shrink: 0;
+        padding: 4px;
+        margin: 0;
+        cursor: pointer;
+        
+        &:hover {
+            background-color: rgba(0, 0, 0, 0.04);
+        }
+    }
+
+    &__title {
+        margin: 0;
+        flex: 1;
+    }
+
+    &__subtitle {
+        margin-top: 24px;
+        margin-bottom: 16px;
+        font-weight: 500;
+    }
+
+    &__carousel {
+        margin-top: 16px;
+        margin-bottom: 16px;
+
+        .slick-slide {
+            padding: 0 8px;
+        }
+
+        .slick-dots {
+            bottom: -40px;
+        }
+
+        .slick-prev,
+        .slick-next {
+            z-index: 1;
+        }
+
+        .slick-prev {
+            left: -25px;
+        }
+
+        .slick-next {
+            right: -25px;
+        }
+    }
+
+    &__carousel-item {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 8px;
+    }
+
+    &__carousel-image {
+        width: 100%;
+        max-width: 350px;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 8px;
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+.MuiDrawer-paper {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}

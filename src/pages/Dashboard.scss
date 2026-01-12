@@ -1,0 +1,132 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(4px);
+
+  &__header {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    gap: 1rem;
+    
+    @media (max-width: 768px) {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+
+  &__title {
+    margin: 0;
+    flex: 1;
+    font-size: 1.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    
+    @media (max-width: 768px) {
+      font-size: 1.5rem;
+      text-align: center;
+    }
+    
+    @media (max-width: 480px) {
+      font-size: 1.25rem;
+      text-align: center;
+    }
+  }
+
+  &__create-button {
+    flex-shrink: 0;
+    background-color: #2065ff;
+    text-transform: none;
+    
+    @media (max-width: 768px) {
+      width: 100%;
+    }
+    
+    &:hover {
+      background-color: #1552cc;
+    }
+  }
+
+  &__backdrop {
+    &.MuiBackdrop-root {
+      z-index: 1301;
+      backdrop-filter: blur(8px);
+      background-color: transparent;
+    }
+  }
+
+  &__table-container {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  &__dialog {
+    .MuiDialog-paper {
+      background-color: rgba(255, 255, 255, 0.95) !important;
+      backdrop-filter: blur(10px) !important;
+    }
+    
+    .MuiDialogContent-root {
+      overflow-y: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+    
+    .MuiDialogTitle-root {
+      position: relative;
+      padding-right: 48px;
+    }
+
+    &-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      padding-right: 48px;
+      margin: 0;
+    }
+
+    &-close {
+      position: absolute !important;
+      right: 8px !important;
+      top: 50% !important;
+      transform: translateY(-50%) !important;
+      z-index: 1;
+      padding: 4px !important;
+      margin: 0 !important;
+    }
+  }
+}
+
+.center-text {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.error-message {
+  color: #d32f2f;
+  font-weight: 500;
+}
